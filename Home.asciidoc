@@ -1,1 +1,3 @@
 = Welcome to the microprofile-training Wiki!
+
+link:Developer-Guide.asciidoc[Developer Guide]
