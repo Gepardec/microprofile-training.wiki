@@ -1,9 +1,13 @@
-# Project Setup
+# Project Guide
 
-## Setup Development Environment
+## System Requirements
+
+## How to setup your environment
+
+## How to provide documentation
 
 # Implementation Guide
 
-## Implement Controllers
+## How to implement Controllers
 
-## Implement Views
+## How to implement JSF views
