@@ -5,6 +5,7 @@ This project will be developed under the umbrella of a [Gepardec Learning Friday
 
 ## Content
 
-[[Developer Guide]]
+[[Developer Guide]]  
+How to setup, run and contribute to this project
 
  
