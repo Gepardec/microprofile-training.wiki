@@ -79,7 +79,7 @@ public class MyController {
 
 For further learning about `Jakarta-MVC` controller see the [Jakarta MVC 1.1.0 specification](https://jakarta.ee/specifications/mvc/1.1/jakarta-mvc-spec-1.1.html).
 
-## How to implement JSF views
+## How to implement (MVC) JSF views
 
 The template engine we have chosen is `JSF` where we only use the templating part of `JSF` to provide us with common components, so 
 that we have a consistent views and an easy way to implement views. The rest is actually plain html, css, text and javascript.
@@ -113,3 +113,5 @@ The directory for all of the applications images.
    The directory holding the images for a context
       * `/<view>`  
       The directory holding the images for a context view
+
+All provided images must be `PNG` files.
