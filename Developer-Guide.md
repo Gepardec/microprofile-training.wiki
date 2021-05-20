@@ -2,6 +2,17 @@
 
 This page represents the guide which will help you to setup the project on your local machine and how to contribute to the project.
 
+The training application is based on the following listed specifications.
+
+* `Jakarte-EE-8`
+* `Microprofile 3.3`
+* `Jakarta-MVC-1.1.0` (JSF as template engine)
+
+The training application uses the following client side libraries.
+
+* `MDB-3.6.0` (Based on Bootstrap 5.Final)
+* `Fontawesome-5.15.2`
+
 ## System Requirements
 
 This project depends on the following software:
@@ -20,6 +31,66 @@ All of our documentation is done in this Github WIKI which relates to the projec
 
 # Implementation Guide
 
-## How to implement Controllers
+## How to implement (MVC) Controllers
+
+Controllers are JAX-RS endpoint classes with the naming scheme `*Controller` e.g. `MPConfigController`
+which provide http based action endpoints and for views to render.
+
+All controller classes need to be annotated with:
+
+1. `@RequestScoped` because in MVC we are stateless
+2. `@Controller` which enables the MVC framework for all contained methods
+
+If not all contained endpoints return a view, then only those endpoint methods need to be annotated with `@Controller`
+which return a view.
+
+The http endpoint are named either as:
+
+1. The http method used e.g. `@GET get()`
+2. The action name e.g. `@Path("/action") action()`
+
+The endpoints either return 
+
+* `String` if a view is returned,
+* or `Response` when no view is needed
+
+See the following snippet for an example controller implementation.
+
+```
+@Path("/path")
+@RequestScoped
+@Controller
+public class MyController {
+
+    @Path("/")
+    @GET
+    public String get() {
+        return "path/index.html";
+    }
+
+    @Path("/action")
+    @GET
+    public String action() {
+        // Do something and return the page
+        return get();
+    }
+}
+```
+
+For further learning about `Jakarta-MVC` controller see the [Jakarta MVC 1.1.0 specification](https://jakarta.ee/specifications/mvc/1.1/jakarta-mvc-spec-1.1.html).
 
 ## How to implement JSF views
+
+The template engine we have chosen is `JSF` where we only use the templating part of `JSF` to provide us with common components, so 
+that we have a consistent views and an easy way to implement views. The rest is actually plain html, css, text and javascript.
+
+The root directory for our views is `src/main/webapp/WEB-INF/views` where we organize our views with the following described structure.
+
+* `/context`  
+The directory which encapsulates the resources and views of a context which could be for instance `basic` or `advanced`.
+   - `/index.xhtml`  
+   The index page for a context which is the entry point and contains the links to the several views. 
+   - `/example-one.xhtml`  
+   The view for the example one. 
+   - `/img`  
+   The directory for the images only for the containing context. 
