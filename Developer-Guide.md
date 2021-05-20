@@ -29,6 +29,11 @@ Install the depending software, check the repository and setup the IDE of your c
 
 All of our documentation is done in this Github WIKI which relates to the projects repository.
 
+# How to use Git Branching
+
+We use the simple [Github-Flow](https://guides.github.com/introduction/flow/) because we need no special version handling. 
+We name our feature branches `feature/<ticket_id_or_expresive_name>` and merge them via reviewed Merge-Requests.
+
 # Implementation Guide
 
 ## How to implement (MVC) Controllers
