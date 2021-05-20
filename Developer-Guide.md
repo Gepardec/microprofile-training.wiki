@@ -1,14 +1,14 @@
 # Project Guide
 
-This page represents the guide which will help you to setup the project on your local machine and how to contribute to the project.
+This page represents the guide which will help you to setup the project on your local machine and tells you how to contribute to the project.
 
-The training application is based on the following listed specifications.
+The project is based on the following listed specifications.
 
 * `Jakarte-EE-8`
 * `Microprofile 3.3`
 * `Jakarta-MVC-1.1.0` (JSF as template engine)
 
-The training application uses the following client side libraries.
+The project uses the following client side libraries.
 
 * `MDB-3.6.0` (Based on Bootstrap 5.Final)
 * `Fontawesome-5.15.2`
@@ -23,7 +23,7 @@ This project depends on the following software:
 
 ## How to setup your environment
 
-Install the depending software, check the repository and setup the IDE of your choice.
+Install the depending software, check out the github repository and setup the IDE of your choice.
 
 ## How to provide documentation
 
@@ -87,9 +87,9 @@ For further learning about `Jakarta-MVC` controller see the [Jakarta MVC 1.1.0 s
 ## How to implement (MVC) JSF views
 
 The template engine we have chosen is `JSF` where we only use the templating part of `JSF` to provide us with common components, so 
-that we have a consistent views and an easy way to implement views. The rest is actually plain html, css, text and javascript.
+that we have consistent views and an easy way to implement views. The rest is actually plain html, css, text and javascript.
 
-The root directory for our views is `src/main/webapp/WEB-INF/views` where we organize our views with the following described structure.
+The root directory for our views is `src/main/webapp/WEB-INF/views` where we organize our views with the following structure.
 
 * `/context`  
 The directory which encapsulates the resources and views of a context which could be for instance `basic` or `advanced`.
