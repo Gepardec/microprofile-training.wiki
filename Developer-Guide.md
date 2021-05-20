@@ -92,5 +92,24 @@ The directory which encapsulates the resources and views of a context which coul
    The index page for a context which is the entry point and contains the links to the several views. 
    - `/example-one.xhtml`  
    The view for the example one. 
-   - `/img`  
-   The directory for the images only for the containing context. 
+
+
+## How to provide static resources
+
+In `Jakarta-MVC` static resources can be provided when located in the `webapp` directory. The static resources are referenced via normal links, 
+no `JSF` involved. 
+
+The main thing to consider is that the `@ApplicationPath(...)` of the `JAX-RS Application` must not define the root path, because the rest engine cannot provide the static resources.
+
+The static resource are organized in the root directory `src/main/webapp/resources` and with the following structure.
+
+* `/<framework>-<version>`   
+The directory for a framework such as `mdb` which also defines the version. 
+* `/css`   
+The directory for all of the applications stylings.
+* `/img`   
+The directory for all of the applications images.
+   * `/<context>`  
+   The directory holding the images for a context
+      * `/<view>`  
+      The directory holding the images for a context view
