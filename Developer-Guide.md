@@ -98,6 +98,46 @@ The directory which encapsulates the resources and views of a context which coul
    - `/example-one.xhtml`  
    The view for the example one. 
 
+### JSF GUI Components
+
+#### Button
+
+Attributes:
+
+1. `text`  
+The text for the button
+2. `path` (Optional)  
+The relative path from teh rest application path on, or a in page references via '#'
+3. `rendered` (Optional, default true)  
+The rendered flag
+
+```
+<tag:button text="Go to example"/>
+<tag:button text="Go to example" path="#otherId"/>
+<tag:button text="Go to example" path="/basic/index"/>
+```
+
+#### Card
+
+The following attributes are required:
+
+1. `id`  
+The unique card id within a view
+2. `title`   
+The card title
+3. `rendered` (Optional, default true)  
+The rendered flag
+
+```
+<tag:card id="test" title="First part">
+    <ui:define name="body">
+        <p>...</p>
+    </ui:define>
+    <ui:define name="buttons">
+        <tag:button text="Go to example" path="/basic/index"/>
+    </ui:define>
+</tag:card>
+```
 
 ## How to provide static resources
 
