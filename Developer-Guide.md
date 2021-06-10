@@ -149,7 +149,8 @@ The main thing to consider is that the `@ApplicationPath(...)` of the `JAX-RS Ap
 The static resource are organized in the root directory `src/main/webapp/resources` and with the following structure.
 
 * `/<framework>-<version>`   
-The directory for a framework such as `mdb` which also defines the version. 
+The directory for a framework such as `mdb` which also defines the version.  
+If a webjar of the used framework exists, then the webjar should be used.
 * `/css`   
 The directory for all of the applications stylings.
 * `/img`   
