@@ -103,14 +103,20 @@ The directory which encapsulates the resources and views of a context which coul
 
 ### JSF GUI Components
 
-#### Button
+#### Tags
+
+The custom JSF tags implement GUI components which are used globally.
+
+`xmlns:tag="http://tags.microprofile.training.gepardec.com"` 
+
+##### Button
 
 Attributes:
 
 1. `text`  
 The text for the button
 2. `path` (Optional)  
-The relative path from teh rest application path on, or a in page references via '#'
+The relative path from the rest application path on, or a in-page references via '#'
 3. `rendered` (Optional, default true)  
 The rendered flag
 
@@ -120,7 +126,26 @@ The rendered flag
 <tag:button text="Go to example" path="/basic/index"/>
 ```
 
-#### Card
+##### Link
+
+Attributes:
+
+1. `text`  
+The text for the button
+2. `path` (Optional)  
+The relative path from the rest application path on, or a in-page references via '#'
+3. `target`  
+The link target (Optional, default _self)
+4. `rendered` (Optional, default true)  
+The rendered flag
+
+```
+<tag:link text="Go to example"/>
+<tag:link text="Go to example" path="#otherId"/>
+<tag:link text="Go to example" path="/basic/index" target="_blank"/>
+```
+
+##### Card
 
 The following attributes are required:
 
